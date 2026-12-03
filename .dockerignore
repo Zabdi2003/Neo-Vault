@@ -1,0 +1,8 @@
+.git
+.gitignore
+Dockerfile
+.dockerignore
+*.sql
+*.md
+config.local.php
+config.local.example.php
