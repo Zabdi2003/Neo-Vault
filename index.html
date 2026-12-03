@@ -51,7 +51,7 @@ main{padding:0 28px 60px;min-width:0}
 .stat:hover .bg{color:color-mix(in srgb,var(--c) 14%,transparent)}
 .stat small{display:block;font:12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.08em;color:#94a3b8;margin-bottom:4px}
 .stat .num{position:relative;font-size:clamp(20px,2.3vw,30px);color:var(--c);text-shadow:0 0 14px color-mix(in srgb,var(--c) 60%,transparent);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.stat.top .num{font-size:clamp(15px,1.5vw,18px);margin-top:8px;font-weight:700}
+.stat.main .num{font-size:clamp(15px,1.5vw,18px);margin-top:8px;font-weight:700}
 .stat .sub{position:relative;font-size:11px;color:#64748b;margin-top:4px;display:flex;align-items:center;gap:5px;flex-wrap:wrap}
 .up{color:var(--up)}.down{color:var(--down)}
 .head{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px;gap:10px;flex-wrap:wrap}
@@ -183,7 +183,7 @@ label{font-size:13px;font-weight:600;color:#b6bdd3;display:block;margin-bottom:4
     <div class="stat" style="--c:var(--n-cyan)"><i class="bg fa-solid fa-sack-dollar"></i><small>Valor estimado total</small><div class="num" id="sVal">$0.00 USD</div><div class="sub" id="sSub"></div></div>
     <div class="stat" style="--c:var(--n-purple)"><i class="bg fa-solid fa-boxes-stacked"></i><small>Total de coleccionables</small><div class="num" id="sCnt">0</div><div class="sub">Piezas registradas</div></div>
     <div class="stat" style="--c:var(--n-pink)"><i class="bg fa-solid fa-gem"></i><small>Alta rareza</small><div class="num" id="sRare">0</div><div class="sub">Épicas y legendarias</div></div>
-    <div class="stat top" style="--c:var(--n-green)"><i class="bg fa-solid fa-crown"></i><small>Categoría principal</small><div class="num" id="sTop">N/A</div><div class="sub">Mayor concentración</div></div>
+    <div class="stat main" style="--c:var(--n-green)"><i class="bg fa-solid fa-crown"></i><small>Categoría principal</small><div class="num" id="sTop">N/A</div><div class="sub">Mayor concentración</div></div>
   </section>
 
   <div class="head">
